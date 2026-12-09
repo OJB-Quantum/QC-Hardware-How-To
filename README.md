@@ -2355,20 +2355,19 @@ Borrowed from: Ezratty, *Understanding Quantum Technologies*, arXiv 2111.15352, 
 
 --- 
 
-### Comparison Between Bose-Einstein Condensates, Superconducting Transmons, & Superconducting Linear Coplanar Waveguide Resonators
+### Comparison Between Bose–Einstein Condensates, Superconducting Transmons, and Superconducting Linear Coplanar Waveguide Resonators
 
-| Aspect | Bose–Einstein Condensate (BEC) | Nonlinear JJ qubit (transmon) | Linear CPW resonator |
-| :----------------------------------------------- | :-------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------- |
-| **Physical carriers** | Neutral atoms (bosons) | Circuit’s superconducting phase across a JJ (plasma mode of Cooper pairs) | Microwave photons in a distributed superconducting cavity |
-| **Underlying order parameter** | $\Psi=\sqrt{n}e^{i\theta}$ (global $U(1)$ broken) | Superconducting $\Delta e^{i\theta}$ (phase mode gapped by Anderson–Higgs); circuit degree $\hat\varphi$ | No broken symmetry of the photon field; <br>harmonic cavity mode $a,a^\dagger$ in a superconducting environment |
-| **Governing equation/ Hamiltonian** | Gross–Pitaevskii equation; Bogoliubov theory for excitations | $H=4E_C(\hat n-n_g)^2-E_J\cos\hat\varphi$ → weakly anharmonic oscillator; $\omega_{10} \approx \frac{\sqrt{8E_JE_C}}{\hbar}-\frac{E_C}{\hbar}$ | $H=\hbar\omega_r\big(a^\dagger a+\tfrac12\big)$ (harmonic) |
-| **Collective low‑energy modes** | Bogoliubov phonons <br>(gapless as $k \to 0$) | Localized **plasma** oscillations; levels $\lvert0\rangle,\lvert1\rangle,\lvert2\rangle,\dots$ with weak anharmonicity | Photons $\lvert n\rangle$ in standing‑wave modes; <br>strictly harmonic spacing |
-| **Josephson physics** | Yes, across weak links in atomtronic circuits; oscillations & self‑trapping | Foundational: $E_J$ sets the nonlinearity | Indirect: CPW provides the linear EM environment coupling to JJ qubits |
-| **Goldstone/ phase mode** | **Gapless** (sound) | **Gapped** to plasma frequency (Anderson–Higgs in a charged condensate) | Not applicable (no spontaneous symmetry breaking of the cavity field) |
-| **“Is it a condensate?”** | **Yes**—thermodynamic condensation of atoms | **No**—these are quantized circuit modes built on a BCS condensate | **No** for standard CPWs (photons lack an equilibrium chemical potential); **Yes** in dye‑microcavity photon BEC platforms |
-| **Typical excitation scale** | **Hz–kHz** (trap & sound‑set; Bragg phonons in the kHz range) | $\omega_{10}/2\pi \sim 4–8$ GHz (device‑dependent) | $\omega_r/2\pi \sim 2–10$ GHz; internal $Q$ commonly $10^5–10^6$, $>10^6$ achievable |
-| **Representative states ($\lvert\cdot\rangle$)** | Collective modes, $\lvert\text{phonon }k\rangle$ | $\lvert0\rangle,\lvert1\rangle,\lvert2\rangle$ (qubit subspace $\lvert0\rangle,\lvert1\rangle$) | $\lvert n\rangle$, coherent $\lvert\alpha\rangle$, stabilized cat states |
-| **Open‑access anchors** | Dalfovo–Giorgini–Pitaevskii–Stringari (RMP); Bragg phonons | Koch **et al.** (transmon) + Shimano–Tsuji (Higgs/phase) | Göppl (CPW resonators), Blais **et al.** (cQED), Klaers/Weitz (photon BEC) |
+| Aspect | Bose–Einstein Condensate (BEC) | Nonlinear Josephson Junction (JJ) Qubit (Transmon) | Linear Coplanar Waveguide (CPW) Resonator |
+| :--- | :--- | :--- | :--- |
+| **Physical carriers** | Neutral atoms (bosons) | Circuit's superconducting phase across a JJ (plasma mode of Cooper pairs) | Microwave photons in a distributed superconducting cavity |
+| **Underlying order parameter** | $\Psi = \sqrt{n}\,e^{i\theta}$ <br> (global $U(1)$ symmetry broken) | Superconducting $\Delta e^{i\theta}$ (phase mode gapped by Anderson–Higgs); circuit variable $\hat{\varphi}$ | No broken symmetry of the photon field; harmonic cavity mode $\hat{a}, \hat{a}^\dagger$ in a superconducting environment |
+| **Governing equation/ Hamiltonian** | Gross–Pitaevskii equation; Bogoliubov theory for excitations | $\hat{H} = 4E_C(\hat{n} - n_g)^2 - E_J\cos\hat{\varphi}$ <br> (weakly anharmonic oscillator); $\omega_{10} \approx \frac{\sqrt{8E_J E_C}}{\hbar} - \frac{E_C}{\hbar}$ | $\hat{H} = \hbar\omega_r\bigl(\hat{a}^\dagger \hat{a} + \tfrac{1}{2}\bigr)$ (harmonic) |
+| **Collective low-energy modes** | Bogoliubov phonons <br> (gapless as $k \to 0$) | Localized **plasma** oscillations; levels $\lvert 0\rangle, \lvert 1\rangle, \lvert 2\rangle, \dots$ with weak anharmonicity | Photons $\lvert n\rangle$ in standing-wave modes; exact harmonic spacing |
+| **Josephson physics** | Yes, across weak links in atomtronic circuits; oscillations and self-trapping | Foundational: $E_J$ sets the nonlinearity | Indirect: CPW provides the linear electromagnetic (EM) environment coupling to JJ qubits |
+| **Goldstone/ phase mode** | **Gapless** (phonon/sound in a single extended condensate) | **Relative phase/population oscillation** across a weak link (analogous to JJ junction) | **Harmonic spacing** ($\hbar\omega_r$) for successive photon occupations of a single linear mode |
+| **"Is it a condensate?"** | **Yes:** thermodynamic condensation of atoms | **No:** quantized circuit modes built on a Bardeen–Cooper–Schrieffer (BCS) condensate | **No** for standard CPWs (photons lack an equilibrium chemical potential); **Yes** in dye-microcavity photon BEC platforms |
+| **Typical excitation scale** | **Hz–kHz** (trap and sound scales; Bragg phonons in the kHz range) | $\omega_{10}/(2\pi) \sim 4$–$8\ \mathrm{GHz}$ (device-dependent) | $\omega_r/(2\pi) \sim 2$–$10\ \mathrm{GHz}$; internal $Q$ commonly $10^5$–$10^6$, with values above $10^6$ achievable |
+| **Representative states ($\lvert\cdot\rangle$)** | Collective modes, $\lvert \text{phonon } k\rangle$ | $\lvert 0\rangle, \lvert 1\rangle, \lvert 2\rangle$ (qubit subspace $\lvert 0\rangle, \lvert 1\rangle$) | $\lvert n\rangle$, coherent $\lvert\alpha\rangle$, stabilized cat states |
 
 - BEC vs nonlinear JJ‑qubit excitations: similar only at the level of macroscopic phase and coherence inherited from broken‑symmetry order parameters; different in that BEC is a true thermodynamic condensation of particles with Bogoliubov phonons, whereas qubit excitations are anharmonic plasma modes of a superconducting circuit whose phase mode is gapped and whose “two‑levelness” is engineered.
 
