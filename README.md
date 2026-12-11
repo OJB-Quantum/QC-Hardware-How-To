@@ -1269,7 +1269,7 @@ Quantum Hardware + Quantum‑Adjacent Hardware
 ```
 Transmon family, transmon-derived extensions, and related quarton circuits
 │
-├── Original capacitively shunted Cooper-pair-box transmon          [E]
+├── Original capacitively shunted Cooper-pair-box transmon         [E]
 │
 ├── Geometry, flux control, coupling, and packaging
 │   ├── [01] Split transmon / SQUID transmon                        [E]
@@ -1289,18 +1289,19 @@ Transmon family, transmon-derived extensions, and related quarton circuits
 │   │   ├── Ge/Si nanowire and planar Ge implementations
 │   │   ├── Graphene implementations
 │   │   ├── Sn/InAs implementations
-│   │   └── Carbon-nanotube implementations
+│   │   ├── Carbon-nanotube implementations
+│   │   └── Cd₃As₂ nanowire implementation                         [E]
 │   │
 │   ├── [11] Mergemon / merged-element transmon (MET)               [E]
-│   │   ├── [12] FinMET                                          [C/T]
+│   │   ├── [12] FinMET                                            [C/T]
 │   │   └── Fully crystalline van der Waals MET implementations
 │   │
 │   ├── [13] Planaron                                              [S]
-│   ├── [14] Ferrotransmon / Ferromon                               [T]
+│   ├── [14] Ferrotransmon / Ferromon                               [C/T]
 │   └── [15] FEmon / ferroelectric transmon                         [T]
 │
 ├── Multimode and coupled-transmon circuit architectures
-│   ├── [16] Tunable-coupling qubit (TCQ) and Dimon family           [E]
+│   ├── [16] Tunable-coupling qubit (TCQ) and Dimon family          [E]
 │   ├── [17] Trimon                                                [E]
 │   ├── [18] Transmon molecule                                     [E]
 │   ├── [19] P-mon                                                 [E]
@@ -1323,12 +1324,22 @@ Transmon family, transmon-derived extensions, and related quarton circuits
 │   └── [30] Spinmon                                               [T]
 │
 └── Related flux-qubit architectures with engineered potentials
-    └── [31] Quarton / quarton flux qubit                           [E]
+    └── [31] Quarton flux qubit                                     [E]
         ├── Nearly quartic potential at the operating point
         ├── Positive anharmonicity
-        └── Vertically stacked Josephson-junction-array
-            implementations                                       [E]
+        └── Implementations with vertically stacked
+            Josephson junction arrays                             [E]
 ```
+
+Legend for the tree
+
+| Tag | Info |
+|---|---|
+| `[E]` | Experiment demonstrates coherent qubit control or measures the intended coupling for a coupler. |
+| `[S]` | Spectroscopy resolves anharmonic transitions in a fabricated device. |
+| `[C/T]` | Experiments characterize key components of a proposed qubit. |
+| `[T]` | Theoretical qubit proposal. |
+
 
 > Acronym Glossary for the Hardware‑Taxonomy Tree
 > 
