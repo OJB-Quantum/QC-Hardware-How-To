@@ -1269,7 +1269,7 @@ Quantum Hardware + Quantum‑Adjacent Hardware
 ```
 Transmon family, transmon-derived extensions, and related quarton circuits
 │
-├── Original capacitively shunted Cooper-pair-box transmon
+├── Original capacitively shunted Cooper-pair-box transmon          [E]
 │
 ├── Geometry, flux control, coupling, and packaging
 │   ├── [01] Split transmon / SQUID transmon                        [E]
