@@ -70,99 +70,111 @@ In conclusion, nanotechnology is a highly interdisciplinary STEM field that is a
 of systems are key ideas of the intersection between both technologies. They can be leveraged to meet the sustainability needs of tomorrow and the distant future.
 
 Supplementary Images:
-![](./images/2025_02_25_0af6ffed4af9259db68eg-11_592_1605_344_260.jpg)
+<img width="1804" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-02_933_1804_1127_155" src="https://github.com/user-attachments/assets/d5f96dc6-71d6-42f8-a33f-1f84028a9e40" />
 
 Overview of the Full Quantum Stack vs. the Engineering Cycle of Circuit Quantum Electrodynamics (cQED) Device (Gao at al., PRX Quantum, 2021).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-11_1232_1472_1086_321.jpg)
+<img width="1605" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-11_592_1605_344_260" src="https://github.com/user-attachments/assets/49aa5c25-4211-4286-8c0e-005c42adc8f4" />
 
 Detailed Schematic of the Measurement Configuration for a Quantum Processor Containing Two Single-Electron Spin Qubits from Quantum Dots
 (Watson et al., Nature, 2018).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-12_849_1657_234_191.jpg)
+<img width="1472" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-11_1232_1472_1086_321" src="https://github.com/user-attachments/assets/db62c9d2-cfdc-493d-a73c-833e3b1160ba" />
 
 Stencil Cut-Out [Left] vs. Lithography Exposure Mask [Right] (Onri Jay Benally) \& (Kumar et al., Synthesis of Inorganic Nanomaterials, 2018).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-12_1055_1058_1202_531.jpg)
+<img width="1657" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-12_849_1657_234_191" src="https://github.com/user-attachments/assets/919a71ad-075d-4d21-91c4-b786fe14cfdd" />
 
 Dark Field \& Light Field Images Taken Using a Scanning Transmission Electron Microscope (STEM). Shown is Crystalline Structure of Atoms From a SrTiO3 Thin Film Sample. The Colored Dots Represent Positions of Atoms. Green: Strontium, Red: Oxygen, \& Grey: Titanium. (Wikimedia Commons).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-13_952_1679_326_261.jpg)
+<img width="1058" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-12_1055_1058_1202_531" src="https://github.com/user-attachments/assets/b7d702b6-f446-4b58-a431-a3a058cae089" />
 
 Example of G-Code Used in Both Top-Down and Bottom-Up Manufacturing. Application Includes But is Not Limited to LASER Cutting, CNC Machining, and 3D Printing (howtomechatronics.com).
-
-Reference Points Highlighted in Light Blue. Electron-Beam Lithography System [Left], Fused
-![](./images/2025_02_25_0af6ffed4af9259db68eg-13_581_2033_1469_42.jpg)
+<img width="1679" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-13_952_1679_326_261" src="https://github.com/user-attachments/assets/6e418291-3c60-4900-9ae6-9f75567eef1f" />
 
 Deposition Modeling 3D Printer [Center], Computer Numerical Control Milling Machine [Right] (Onri Jay Benally) \& (Protolabs).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-14_928_1963_254_73.jpg)
+<img width="2033" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-13_581_2033_1469_42" src="https://github.com/user-attachments/assets/57068827-4c55-4bb2-b75f-686b0dbd9150" />
 
 Layout of a General Chipset Manufacturing Process
 (Ezratty, Understanding Quantum Technologies, 2022).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-14_778_1977_1324_69.jpg)
+<img width="1963" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-14_928_1963_254_73" src="https://github.com/user-attachments/assets/cdbff7f1-0e70-4896-ae54-15f430b33cf0" />
 
 Example of a Quantum Chip Design Process Flow in Preparation for Direct-Write Electron-Beam Lithography Exposure (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-15_969_2045_235_36.jpg)
+<img width="1977" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-14_778_1977_1324_69" src="https://github.com/user-attachments/assets/b63af331-52b8-42c8-8f1b-fc97cc8a16d0" />
 
 Collection of Unpatterned \& Patterned Spintronic Chips [Left]. Self-Portrait Containing a Raith EBPG 5000+ Maskless Electron-Beam Lithography System in the Background [Right] (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-16_1617_1630_254_253.jpg)
+<img width="2045" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-15_969_2045_235_36" src="https://github.com/user-attachments/assets/8d1fc8eb-6be8-4b6e-b953-bfcde05ae993" />
 
 Image Collection of Deposition, Etching, Lithography, and Testing Equipment From the (Nano Magnetism \& Quantum Spintronics Lab) \& (Minnesota Nano Center), Located at the University of Minnesota-Twin Cities, USA (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-17_809_1952_235_81.jpg)
+<img width="1630" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-16_1617_1630_254_253" src="https://github.com/user-attachments/assets/c21e7913-37b6-400e-b7aa-d854142c3744" />
 
 Wide Shot of the Cryogenic Lab within the Quantum Device Lab (Google Quantum AI).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-18_800_1639_237_213.jpg)
+<img width="1952" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-17_809_1952_235_81" src="https://github.com/user-attachments/assets/ffe9ba5c-da33-4074-95e8-6215f03597f1" />
 
 Randomized Micropattern Example of a 2-Step Lithography Mask Drawing Performed in AutoCAD, Containing Rough \& Fine Alignment Markers (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-18_827_1010_1191_544.jpg)
+<img width="1639" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-18_800_1639_237_213" src="https://github.com/user-attachments/assets/7d68c3ec-b06e-49b8-b368-0ea835660542" />
+
 
 Example of a Multi-Step Lithography Pattern Layout of 6 Superconducting Qubits Converted from an Automated GDS Design File in Qiskit Metal to an AutoCAD Drawing for Inspection (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-19_885_890_243_615.jpg)
+<img width="1010" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-18_827_1010_1191_544" src="https://github.com/user-attachments/assets/845c24bb-61fb-47f9-9243-70bd72f49586" />
+
 
 Example of a Generic Crossbar Array Layout Shown as an AutoCAD Drawing with Tiny Square Alignment Markers Near the Corners of the Chip (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-19_936_1646_1256_234.jpg)
+<img width="890" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-19_885_890_243_615" src="https://github.com/user-attachments/assets/049f1839-ec39-442f-aee2-e2e706b43a63" />
+
 
 Two Fully Fabricated Samples That Employ Electron Spin-Dependent Quantum Tunneling for Efficient Classical Memory in Spintronic Devices Called Spin-Orbit Torque Magnetic Tunnel Junctions (SOT-MTJs). Applications Include but are Not Limited to Magnetic Random Access
+<img width="1646" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-19_936_1646_1256_234" src="https://github.com/user-attachments/assets/4f936a82-1a89-40a8-b295-a14b197ffcaa" />
 
-Memory, Spin Logic Arrays, \& Spin-Based Oscillators (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-20_1069_1120_325_500.jpg)
 
 Example of a Superconducting Quantum Circuit Layout Prepared in KLayout and Subsequently Rendered with Raytracing Techniques in Blender (Onri Jay Benally).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-21_936_1248_280_436.jpg)
+<img width="1120" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-20_1069_1120_325_500" src="https://github.com/user-attachments/assets/2ae81137-d495-4373-9f6c-2a405b320dc9" />
+
 
 3D Model Cross-Section of An Integrated Device Containing Many Layers Of Deposited, Lithographed, Etched, \& Polished Metal (Conductors), Oxides, Nitrides, \& Semiconductors (Wikimedia Commons - KAIST).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-21_966_1273_1425_426.jpg)
+<img width="1248" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-21_936_1248_280_436" src="https://github.com/user-attachments/assets/b680c415-7b81-4574-a784-d42734340850" />
 
 A Multi-Layered Application Specific Integrated Circuit on Silicon (IBM Research).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-22_1307_1441_233_342.jpg)
+<img width="1273" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-21_966_1273_1425_426" src="https://github.com/user-attachments/assets/fac88a37-2b7c-4b41-bd93-ad2fb6984524" />
+
 
 3D Model of a Quantum Integrated Circuit (Veldhorst et al., Nat Commun, 2017).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-23_1237_1253_262_393.jpg)
+<img width="1441" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-22_1307_1441_233_342" src="https://github.com/user-attachments/assets/460df427-4f60-4761-a703-6b54180c1de8" />
+
 
 A Portrait of Hans Christian Ørsted That Was Nanopatterned and Subsequently Scanned with an Atomic Force Microscope Probe on the Same Machine, a Heidelberg NanoFrazor ${ }^{\circledR}$ Scanning Thermal Probe Lithography System (Technical University of Denmark-Physics \& Heidelberg Instruments).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-24_882_1101_258_493.jpg)
+<img width="1253" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-23_1237_1253_262_393" src="https://github.com/user-attachments/assets/81b536a3-c505-416b-a86c-89b3d1f0763a" />
+
 
 Schematic of a Scanning Tunneling Microscope Used to Image the Topology of a Material or Device Surface at the Atomic Level
 (Michael Schmid \& Grzegorz Pietrzak, CC BY-SA 2.0 at, https://commons.wikimedia.org/w/index.php?curid=89194170).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-24_993_1039_1387_565.jpg)
+<img width="1101" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-24_882_1101_258_493" src="https://github.com/user-attachments/assets/83be41ed-e0bd-4e9c-bd99-b9b6fd467409" />
+
 
 A Desktop Scanning Tunneling Microscope (STM) Capable of Atomic-Level Resolution (Nanosurf).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-25_1115_1649_231_233.jpg)
+<img width="1039" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-24_993_1039_1387_565" src="https://github.com/user-attachments/assets/77a4e86c-eca9-4705-94ef-e4599cd74f13" />
+
 
 Setup of a Scanning Tunneling Microscope, Used to Capture Images of Single Atoms or Manipulate Their Position on a Substrate (IBM Research).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-26_1391_1519_237_300.jpg)
+<img width="1649" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-25_1115_1649_231_233" src="https://github.com/user-attachments/assets/60c4bcf7-8022-4341-81bb-bc5295e9a27d" />
+
 
 Illustration and Images of a Nanoparticle-based Single-Electron Transistor (SET), with an Arrangement of Source, Drain, and Gate Electrodes. The Last Two Images on the Bottom Show Both Scanning \& Transmission Electron Micrographs of the Device (Bitton et al., Nat. Commun., 2017).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-27_1408_1586_338_264.jpg)
+<img width="1519" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-26_1391_1519_237_300" src="https://github.com/user-attachments/assets/d6a93883-0f3a-4a5a-950c-4a85f58cf8c2" />
+
 
 Chip Layout \& Wafer Fabricated by Complementary Metal Oxide Semiconductor (CMOS) Processes for Quantum Photonic Circuits (Bao et al., Nature Photonics, 2023).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-28_765_1622_249_246.jpg)
+<img width="1586" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-27_1408_1586_338_264" src="https://github.com/user-attachments/assets/9dbffb13-d24b-4a10-8840-7205864df59e" />
+
 
 Example of Cascaded Mach-Zehnder Interferometers (MZIs) on a Cryogenically Compatible Quantum Photonics Chip. The Piezo-Optomechanical Components are Designed to Impart Strain on the Optical Waveguides for Chip Control.
 (Dong et al., Nat. Photon., 2021).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-28_955_1261_1371_432.jpg)
+<img width="1622" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-28_765_1622_249_246" src="https://github.com/user-attachments/assets/37cfd8b9-ca6e-4cd9-a669-0a5159a0ca4c" />
+
 
 A Close-Up of Gold Wire Bonds on an Oxford Surface Ion Trap Chip (Jeff Sherman, 2009).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-29_1557_1133_241_496.jpg)
+<img width="1261" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-28_955_1261_1371_432" src="https://github.com/user-attachments/assets/b7e92189-3bf1-48e4-bc67-12be7ae48357" />
+
 
 A Modular Cryogenic Circuit Board Containing Digital-To-Analog Converters \& Analog-ToDigital Converters, for Interfacing Solid-State Qubits with Commercially Available FieldProgrammable Gate Arrays (FPGAs). Its Purpose is Qubit Readout \& Control (Reilly, npj Quantum Inf, 2015).
-![](./images/2025_02_25_0af6ffed4af9259db68eg-30_1009_1308_276_395.jpg)
+<img width="1133" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-29_1557_1133_241_496" src="https://github.com/user-attachments/assets/629df641-a34d-4095-a2e5-908aecb01caf" />
+
 
 Example of a Compact Sub-Kelvin Measurement Configuration Using Commercially Available Complementary Metal Oxide (CMOS) Multiplexer (Wuetz et al., npj Quantum Inf, 2020).
-
+<img width="1308" height="auto" alt="2025_02_25_0af6ffed4af9259db68eg-30_1009_1308_276_395" src="https://github.com/user-attachments/assets/95ac47e3-76a0-421e-b921-bcf70e422d7d" />
